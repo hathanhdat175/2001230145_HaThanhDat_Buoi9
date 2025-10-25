@@ -1,0 +1,47 @@
+﻿@model BookStore.Models.SACH
+
+@{
+    ViewBag.Title = "Xác nhận xóa sách";
+    Layout = "~/Views/Shared/_Layout.cshtml"; 
+}
+
+<h2>XÁC NHẬN THÔNG TIN SÁCH CẦN XÓA</h2>
+<h3>Bạn quyết định xóa quyển sách này?</h3>
+
+<div>
+    <hr />
+   
+    <dl class="dl-horizontal">
+        <dt>Tên sách:</dt>
+        <dd>@Html.DisplayFor(model => model.TenSach)</dd>
+
+        <dt>Giá bán:</dt>
+        <dd>@String.Format("{0:0,0} VND", Model.GiaBan)</dd>
+
+        <dt>Mô tả:</dt>
+        <dd>@Html.Raw(Model.MoTa)</dd>
+
+        <dt>Ảnh bìa:</dt>
+        <dd><img src="@Url.Content("~/Hinhsanpham/" + Model.AnhBia)" width="120px" /></dd>
+
+        <dt>Ngày cập nhật:</dt>
+        <dd>@String.Format("{0:dd/MM/yyyy}", Model.NgayCapNhat)</dd>
+
+        <dt>Chủ đề:</dt>
+        <dd>@Html.DisplayFor(model => model.CHUDE.TenChuDe)</dd>
+
+        <dt>Nhà xuất bản:</dt>
+        <dd>@Html.DisplayFor(model => model.NHAXUATBAN.TenNXB)</dd>
+    </dl>
+
+    
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="form-actions no-color">
+            <input type="submit" value="Xóa" class="btn btn-danger" /> |
+            @Html.ActionLink("Trở về", "DsSach")
+        </div>
+    }
+</div>

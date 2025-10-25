@@ -1,0 +1,111 @@
+﻿@model BookStore.Models.SACH
+
+@{
+    ViewBag.Title = "ThemMoiSach";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>THÊM SÁCH MỚI</h2>
+
+@* Lưu ý quan trọng: Phải thêm "enctype = "multipart/form-data""
+    để form có thể upload file.
+*@
+@using (Html.BeginForm("ThemMoiSach", "Sach", FormMethod.Post, new { @enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-horizontal">
+        <h4>Thông tin sách</h4>
+        <hr />
+        @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+        @* Thêm các trường cơ bản (Tên sách, Giá bán, SL tồn) *@
+        <div class="form-group">
+            @Html.LabelFor(model => model.TenSach, "Tên sách", htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.EditorFor(model => model.TenSach, new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => model.TenSach, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.GiaBan, "Giá bán", htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.EditorFor(model => model.GiaBan, new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => model.GiaBan, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.SoLuongTon, "Số lượng tồn", htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.EditorFor(model => model.SoLuongTon, new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => model.SoLuongTon, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        @* Mã từ Ảnh 3 (Trang 61) - Dropdown Chủ đề *@
+        <div class="form-group">
+            @Html.LabelFor(model => model.MaCD, "Mã chủ đề", htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.DropDownList("MaCD", null, htmlAttributes: new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.MaCD, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        @* Mã từ Ảnh 3 (Trang 61) - Dropdown Nhà xuất bản *@
+        <div class="form-group">
+            @Html.LabelFor(model => model.MaNXB, "Mã NXB", htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.DropDownList("MaNXB", null, htmlAttributes: new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.MaNXB, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        @* Mã từ Ảnh 3 (Trang 61) - Ngày cập nhật *@
+        <div class="form-group">
+            @Html.LabelFor(model => model.NgayCapNhat, "Ngày cập nhật", htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                <input type="date" name="Ngaycapnhat" />
+                @Html.ValidationMessageFor(model => model.NgayCapNhat, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        @* Mã từ Ảnh 3 (Trang 61) - Upload file ảnh bìa *@
+        <div class="form-group">
+            @Html.LabelFor(model => model.AnhBia, "Ảnh bìa", htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                <input type="file" name="fileupload" />
+                @* Hiển thị thông báo lỗi (nếu có) từ Controller *@
+                <span style="color:red">@ViewBag.Thongbao</span>
+            </div>
+        </div>
+
+        @* Mã từ Ảnh 3 (Trang 61) - Thẻ mô tả (dùng TinyMCE) *@
+        <div class="form-group">
+            @Html.LabelFor(model => model.MoTa, "Mô tả", htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                <textarea name="Mota">Mô tả thông tin sách</textarea>
+                @Html.ValidationMessageFor(model => model.MoTa, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        @* Nút Submit *@
+        <div class="form-group">
+            <div class="col-md-offset-2 col-md-10">
+                <input type="submit" value="Thêm mới" class="btn btn-default" />
+            </div>
+        </div>
+    </div>
+}
+
+<div>
+    @Html.ActionLink("Về lại trang quản lý", "DsSach")
+</div>
+
+@* Script cho TinyMCE (Trang 61) - Đặt ở cuối file *@
+@* Bạn cần tải thư viện tinymce và đặt vào thư mục /Scripts/ *@
+<script src="~/Scripts/tinymce/tinymce.min.js"></script>
+<script>
+    tinymce.init({ selector: 'textarea' });
+</script>

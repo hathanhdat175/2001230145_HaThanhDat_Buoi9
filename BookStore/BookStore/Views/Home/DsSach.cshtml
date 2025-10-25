@@ -1,0 +1,76 @@
+﻿
+@model List<BookStore.Models.SACH>
+@using BookStore.Models 
+
+@{
+    ViewBag.Title = "Quản lý Sách";
+    Layout = "~/Views/Shared/_Layout.cshtml"; 
+}
+
+
+@helper truncate(string input, int length)
+{
+    if (string.IsNullOrEmpty(input) || input.Length <= length)
+    {
+        @input
+    }
+    else
+    {
+        @input.Substring(0, length)<text>...</text>
+    }
+}
+
+<h2>QUẢN LÝ THÔNG TIN SÁCH</h2>
+
+<p>
+    
+    @Html.ActionLink("Tạo Sách Mới", "ThemMoiSach")
+</p>
+
+<table class="table">
+    <tr>
+        @* Đây là các tiêu đề cột (có thể khác với tên thuộc tính) *@
+        <th>Tên sách</th>
+        <th>Giá bán</th>
+        <th>Mô tả</th>
+        <th>Ảnh bìa</th>
+        <th>Chủ đề</th>
+        <th>Nhà xuất bản</th>
+        <th>Chức năng</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.TenSach)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.GiaBan)
+            </td>
+            <td>
+               
+                @truncate(item.MoTa, 100)
+            </td>
+            <td>
+                
+                <img src="@Url.Content("~/Hinhsanpham/" + item.AnhBia)" style="max-width: 80px;" alt="Ảnh bìa" />
+            </td>
+            <td>
+               
+                @Html.DisplayFor(modelItem => item.CHUDE.TenChuDe)
+            </td>
+            <td>
+                
+                @Html.DisplayFor(modelItem => item.NHAXUATBAN.TenNXB)
+            </td>
+            <td>
+                
+                @Html.ActionLink("Sửa", "SuaSach", new { id = item.MaSach }) |
+                @Html.ActionLink("Chi tiết", "ChiTietSach", new { id = item.MaSach }) |
+                @Html.ActionLink("Xóa", "XoaSach", new { id = item.MaSach })
+            </td>
+        </tr>
+
+    }
+</table>

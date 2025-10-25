@@ -1,0 +1,81 @@
+﻿@model BookStore.Models.SACH
+
+@{
+    ViewBag.Title = "Thông tin chi tiết sách";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>THÔNG TIN CHI TIẾT SÁCH</h2>
+
+<div>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            Tên sách:
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.TenSach)
+        </dd>
+
+        <dt>
+            Giá bán:
+        </dt>
+        <dd>
+            @* Định dạng giá bán theo Trang 63 *@
+            @String.Format("{0:0,0} VND", Model.GiaBan)
+        </dd>
+
+        <dt>
+            Mô tả:
+        </dt>
+        <dd>
+            @* Hiển thị mô tả (cho phép HTML nếu bạn đã lưu bằng TinyMCE) *@
+            @Html.Raw(Model.MoTa)
+        </dd>
+
+        <dt>
+            Ảnh bìa:
+        </dt>
+        <dd>
+            @* Hiển thị ảnh bìa theo Trang 63 *@
+            <img src="@Url.Content("~/Hinhsanpham/" + Model.AnhBia)" width="120px" alt="Ảnh bìa" />
+        </dd>
+
+        <dt>
+            Ngày cập nhật:
+        </dt>
+        <dd>
+            @* Định dạng ngày theo Trang 63 *@
+            @String.Format("{0:dd/MM/yyyy}", Model.NgayCapNhat)
+        </dd>
+
+        <dt>
+            Số lượng tồn:
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.SoLuongTon)
+        </dd>
+
+        <dt>
+            Chủ đề:
+        </dt>
+        <dd>
+            @* Hiển thị tên chủ đề từ bảng liên quan *@
+            @Html.DisplayFor(model => model.CHUDE.TenChuDe)
+        </dd>
+
+        <dt>
+            Nhà xuất bản:
+        </dt>
+        <dd>
+            @* Hiển thị tên NXB từ bảng liên quan *@
+            @Html.DisplayFor(model => model.NHAXUATBAN.TenNXB)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @* Thêm link "Sửa" và "Quay lại" *@
+    @Html.ActionLink("Sửa", "SuaSach", new { id = Model.MaSach }) |
+    @Html.ActionLink("Trở về", "DsSach")
+</p>

@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\bookstore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|c:\\users\\lenovo\\onedrive\\m\u00E1y t\u00EDnh\\code\\hathanhdat_buoi9\\hathanhdat_buoi9\\bookstore\\bookstore\\views\\home\\dssach.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\home\\dssach.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\bookstore\\models\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\models\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\bookstore\\views\\home\\themmoisach.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\home\\themmoisach.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\bookstore\\views\\home\\chitietsach.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\home\\chitietsach.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\bookstore\\views\\home\\xoasach.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\home\\xoasach.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\bookstore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\bookstore\\views\\home\\suasach.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C3A4CBB5-B0BF-4232-8312-4F9946C042D7}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\home\\suasach.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SuaSach.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Views\\Home\\SuaSach.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Home\\SuaSach.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Views\\Home\\SuaSach.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Home\\SuaSach.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T04:14:44.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T04:08:10.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "XoaSach.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Views\\Home\\XoaSach.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Home\\XoaSach.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Views\\Home\\XoaSach.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Home\\XoaSach.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T04:05:02.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChiTietSach.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Views\\Home\\ChiTietSach.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Home\\ChiTietSach.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Views\\Home\\ChiTietSach.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Home\\ChiTietSach.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAArwCgAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T03:59:53.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ThemMoiSach.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Views\\Home\\ThemMoiSach.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Home\\ThemMoiSach.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Views\\Home\\ThemMoiSach.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Home\\ThemMoiSach.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAG4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T03:50:15.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DsSach.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Views\\Home\\DsSach.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Home\\DsSach.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Views\\Home\\DsSach.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Home\\DsSach.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAADEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T03:32:39.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Model1.Context.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Models\\Model1.Context.cs",
+              "RelativeDocumentMoniker": "BookStore\\Models\\Model1.Context.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Models\\Model1.Context.cs",
+              "RelativeToolTip": "BookStore\\Models\\Model1.Context.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T03:31:18.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BookStore\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive\\M\u00E1y t\u00EDnh\\CODE\\HaThanhDat_Buoi9\\HaThanhDat_Buoi9\\BookStore\\BookStore\\Controllers\\HomeController.cs*",
+              "RelativeToolTip": "BookStore\\Controllers\\HomeController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T03:27:14.113Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
